@@ -33,6 +33,7 @@
   "data": null
 }
 ```
+
 ### Response Fail Because Invalid Exception
 
 ```json
@@ -63,7 +64,8 @@
 ```
 
 ### Response Fail Because Duplication Exception
-```
+
+```json
 {
   "status": 400,
   "message": "중복된 이메일입니다."
