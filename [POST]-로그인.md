@@ -26,7 +26,7 @@
 ```json
 {
   "status": 200,
-  "message": "로그인에 성공하였습니다.",
+  "message": "LOGIN_SUCCESS",
   "data": {
     "token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3cmpzQG5hdmVyLmNvbSIsImF1dGgiOiJVU0VSIiwiZXhwIjoxNjMwODQxMjAzfQ.QkmyDhPnz9VMEEIukDqca9gDzCra_AajBUbrcI3PMqkqVEZVxvMKFUCpjIuNeifGLygXceA_cY8N29DQhqGCSQ"
   }
