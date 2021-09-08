@@ -28,8 +28,8 @@
 
 ```json
 {
-  "status": 200,
-  "message": "회원가입에 성공하였습니다.",
+  "status": 201,
+  "message": "SIGN_SUCCESS",
   "data": null
 }
 ```
@@ -39,27 +39,27 @@
 ```json
 {
   "status": 400,
-  "message": "이름 형식이 맞지 않습니다."
+  "message": "INVALID_NAME"
 }
 
 {
   "status": 400,
-  "message": "이메일 형식이 맞지 않습니다."
+  "message": "INVALID_EMAIL"
 }
 
 {
   "status": 400,
-  "message": "닉네임 형식이 맞지 않습니다."
+  "message": "INVALID_NICKNAME"
 }
 
 {
   "status": 400,
-  "message": "전화번호 형식이 맞지 않습니다."
+  "message": "INVALID_PHONE_NUMBER"
 }
 
 {
   "status": 400,
-  "message": "비밀번호는 최소 8자 ~ 최대 30자, 최소 영문 소문자, 대문자, 특수문자를 각각 하나 이상 포함해야 합니다."
+  "message": "INVALID_PASSWORD"
 }
 ```
 
@@ -68,16 +68,16 @@
 ```json
 {
   "status": 400,
-  "message": "중복된 이메일입니다."
+  "message": "DUPLICATION_EMAIL"
 }
 
 {
   "status": 400,
-  "message": "중복된 닉네임입니다."
+  "message": "DUPLICATION_NICKNAME"
 }
 
 {
   "status": 400,
-  "message": "중복된 전화번호입니다."
+  "message": "DUPLICATION_PHONE_NUMBER"
 }
 ```
