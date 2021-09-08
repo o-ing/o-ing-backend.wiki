@@ -32,3 +32,12 @@
   }
 }
 ```
+
+### Response Fail
+
+```json
+{
+  "status": 400,
+  "message": "LOGIN_FAIL"
+}
+```
