@@ -39,27 +39,27 @@
 ```json
 {
   "status": 400,
-  "message": "INVALID_NAME"
+  "message": "INVALID_MEMBER_NAME"
 }
 
 {
   "status": 400,
-  "message": "INVALID_EMAIL"
+  "message": "INVALID_MEMBER_EMAIL"
 }
 
 {
   "status": 400,
-  "message": "INVALID_NICKNAME"
+  "message": "INVALID_MEMBER_NICKNAME"
 }
 
 {
   "status": 400,
-  "message": "INVALID_PHONE_NUMBER"
+  "message": "INVALID_MEMBER_PHONE_NUMBER"
 }
 
 {
   "status": 400,
-  "message": "INVALID_PASSWORD"
+  "message": "INVALID_MEMBER_PASSWORD"
 }
 ```
 
@@ -68,16 +68,16 @@
 ```json
 {
   "status": 400,
-  "message": "DUPLICATION_EMAIL"
+  "message": "DUPLICATION_MEMBER_EMAIL"
 }
 
 {
   "status": 400,
-  "message": "DUPLICATION_NICKNAME"
+  "message": "DUPLICATION_MEMBER_NICKNAME"
 }
 
 {
   "status": 400,
-  "message": "DUPLICATION_PHONE_NUMBER"
+  "message": "DUPLICATION_MEMBER_PHONE_NUMBER"
 }
 ```
