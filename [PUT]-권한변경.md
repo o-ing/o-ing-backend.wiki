@@ -15,7 +15,8 @@
 ### Request Body
 ```
 {
-    "email" : "wrjs@naver.com"
+     "email": "smjdhappy@naver.com",
+     "name": "컴퓨터공학부"
 }
 ```
 
@@ -33,6 +34,11 @@
 {
   "status": 400,
   "message": "INVALID_EMAIL"
+}
+
+{
+  "status": 400,
+  "message": "INVALID_CLUB_NAME"
 }
 ```
 
