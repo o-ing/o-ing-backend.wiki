@@ -1,0 +1,31 @@
+### URL
+
+|METHOD|URL|...|
+|---|---|---|
+|GET|/api/clubs|CLUB 조회|
+
+### Response Success
+
+```json
+{
+  "status": 200,
+  "message": "CLUBS_SUCCESS",
+  "data": [
+    {
+      "name": "컴퓨터공학부",
+      "image": "dsadsadadasdads",
+      "branch": "PERFORMING_ARTS"
+    },
+    {
+      "name": "정보통신학부",
+      "image": "dsadsadadasdads",
+      "branch": "PERFORMING_ARTS"
+    },
+    {
+      "name": "국어국문학과",
+      "image": "dsadsadadasdads",
+      "branch": "PERFORMING_ARTS"
+    }
+  ]
+}
+```
