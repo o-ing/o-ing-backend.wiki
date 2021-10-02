@@ -16,7 +16,6 @@
 {
 	"name": "안녕",
 	"image": "dsadsadadasdads",
-	"description": "01037894564",
 	"branch": "PERFORMING_ARTS"
 }
 ```
@@ -32,11 +31,6 @@
 
 ### Response Fail Because Invalid Exception
 ```
-{
-  "status": 400,
-  "message": "INVALID_CLUB_DESCRIPTION"
-}
-
 {
   "status": 400,
   "message": "INVALID_CLUB_NAME"
