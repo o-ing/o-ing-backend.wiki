@@ -16,7 +16,7 @@
 {
 	"name": "안녕",
 	"image": "dsadsadadasdads",
-	"introduce": "01037894564",
+	"description": "01037894564",
 	"branch": "PERFORMING_ARTS"
 }
 ```
@@ -34,7 +34,7 @@
 ```
 {
   "status": 400,
-  "message": "INVALID_CLUB_INTRODUCE"
+  "message": "INVALID_CLUB_DESCRIPTION"
 }
 
 {
