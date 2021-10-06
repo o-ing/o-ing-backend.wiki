@@ -9,7 +9,7 @@
 ```json
 {
   "status": 200,
-  "message": "CLUBS_SUCCESS",
+  "message": "CLUBS_INQUIRY_SUCCESS",
   "data": [
     {
       "name": "컴퓨터공학부",
