@@ -18,13 +18,13 @@
       "branch": "PERFORMING_ARTS"
     },
     {
-      "id": 1,
+      "id": 2,
       "name": "정보통신학부",
       "image": "dsadsadadasdads",
       "branch": "PERFORMING_ARTS"
     },
     {
-      "id": 1,
+      "id": 3,
       "name": "국어국문학과",
       "image": "dsadsadadasdads",
       "branch": "PERFORMING_ARTS"
