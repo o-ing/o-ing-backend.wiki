@@ -2,7 +2,7 @@
 
 |METHOD|URL|...|
 |---|---|---|
-|POST|/api/sign|회원가입|
+|POST|/api/member/sign|회원가입|
 
 ### Request Header
 
