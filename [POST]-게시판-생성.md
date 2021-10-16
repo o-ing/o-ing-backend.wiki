@@ -19,8 +19,8 @@
 
 ```json
 {
-	"title" : "자유게시판",
-	"content" : "이것은 자유게시판 입니다!"
+	"name" : "자유게시판",
+	"description" : "이것은 자유게시판 입니다!"
 }
 ```
 
@@ -38,7 +38,7 @@
 ```json
 {
   "status": 400,
-  "message": "INVALID_BOARD_TITLE"
+  "message": "INVALID_BOARD_NAME"
 }
 ```
 
