@@ -2,7 +2,7 @@
 
 |METHOD|URL|...|
 |---|---|---|
-|POST|/api/login|로그인|
+|POST|/api/member/login|로그인|
 
 ### Request Header
 
