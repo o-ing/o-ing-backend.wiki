@@ -1,7 +1,10 @@
 ### URL
 |METHOD|URL|...|
 |---|---|---|
-|POST|/api/subscription|자기소개서 등록|
+|POST|/api/club/{clubId}/subscription|자기소개서 등록|
+
+### URL
+`http://http://3.38.13.2:8080/api/club/1/subscription`
 
 ### Request Header
 ```
@@ -14,7 +17,6 @@
 ### Request Body
 ```
 {
-	"name": "컴퓨터공학부",
 	"resume" : "자기소개서다"
 }
 ```
@@ -32,11 +34,6 @@
 ```
 {
   "status": 400,
-  "message": "INVALID_CLUB_NAME"
-}
-
-{
-  "status": 400,
   "message": "INVALID_SUBSCRIPTION_RESUME"
 }
 
@@ -52,12 +49,22 @@
   "status": 400,
   "message": "NOT_EXIST_MEMBER"
 }
+
+{
+  "status": 400,
+  "message": "NOT_EXIST_CLUB"
+}
 ```
 
-### Response Fail Because DuplicationArgument Exception
+### Response Fail Because AlreadyExitsException Exception
 ```
 {
   "status": 400,
   "message": "ALREADY_SIGN_CLUB"
+}
+
+{
+  "status": 400,
+  "message": "ALREADY_SUBSCRIPT_CLUB"
 }
 ``` 
