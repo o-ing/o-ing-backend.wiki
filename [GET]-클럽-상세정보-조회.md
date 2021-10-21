@@ -12,8 +12,9 @@
   "message": "CLUB_INQUIRY_SUCCESS",
   "data": {
     "id": 1,
-    "name": "컴퓨터공학부",
+    "name": "컴퓨터공학부부",
     "image": "dsadsadadasdads",
+    "description": "### Club 소개 화면입니다.",
     "branch": "PERFORMING_ARTS"
   }
 }
