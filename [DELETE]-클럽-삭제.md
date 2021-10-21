@@ -2,7 +2,7 @@
 
 |METHOD|URL|...|
 |---|---|---|
-|DELETE|/api/club/{clubId}|클럽 삭제|
+|DELETE|/api/admin/club/{clubId}|클럽 삭제|
 
 ### Request Header
 
