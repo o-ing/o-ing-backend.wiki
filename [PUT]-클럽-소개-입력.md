@@ -2,7 +2,7 @@
 
 |METHOD|URL|...|
 |---|---|---|
-|POST|/api/club|club 상세 입력|
+|PUT|/api/club|club 상세 입력|
 
 ### Request Header
 
