@@ -2,7 +2,7 @@
 
 |METHOD|URL|...|
 |---|---|---|
-|GET|`/api/club/{clubId}/board/{boardId}/post/{postId}`|CLUB 조회|
+|GET|`/api/club/{clubId}/board/{boardId}/post/{postId}`|게시글 단건 조회|
 
 ### Response Success
 
