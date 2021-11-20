@@ -28,10 +28,11 @@
   "status": 200,
   "message": "LOGIN_SUCCESS",
   "data": {
-    "nickname": "22",
-    "role": "ROLE_USER",
-    "clubName": "컴퓨터공학부",
-    "token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3cmpzQG5hdmVyLmNvbSIsImF1dGgiOiJVU0VSIiwiZXhwIjoxNjMwODQxMjAzfQ.QkmyDhPnz9VMEEIukDqca9gDzCra_AajBUbrcI3PMqkqVEZVxvMKFUCpjIuNeifGLygXceA_cY8N29DQhqGCSQ"
+    "id": 4,
+    "nickname": "ddassadsads",
+    "role": "ROLE_MIDDLE_ADMIN",
+    "clubName": "heelllllldd",
+    "token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzbWpkaGFwcHlAbmF2ZXIuY29tIiwiYXV0aCI6IlJPTEVfTUlERExFX0FETUlOIiwiZXhwIjoxNjM3NDg2NjQyfQ.IEthdS7_tA_rq509Rgtme8qit97FZIn-awt9dwIC5J0OscxjV_mGVI5AIavqUhUMXdm4lajACOxPqmfdnU-cWw"
   }
 }
 ```
@@ -42,6 +43,7 @@
   "status": 200,
   "message": "LOGIN_SUCCESS",
   "data": {
+    "id": 4,
     "nickname": "22",
     "role": "ROLE_USER",
     "clubName": "NON_INCLUDE_CLUB",
